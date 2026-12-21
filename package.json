@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/teferakirubel1-del/secure-pipeline-assignment-ttbr-218-17/issues"
   },
-  "homepage": "https://github.com/teferakirubel1-del/secure-pipeline-assignment-ttbr-218-17#readme"
+  "homepage": "https://github.com/teferakirubel1-del/secure-pipeline-assignment-ttbr-218-17#readme",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
 }
