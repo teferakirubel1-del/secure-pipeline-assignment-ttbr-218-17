@@ -1,8 +1,5 @@
-const { exec } = require('child_process');
-
-// VULNERABLE: user input goes straight into a shell command
-function runCommand(userInput) {
-  exec(`ping -c 1 ${userInput}`);
+function add(a, b) {
+  return Number(a) + Number(b);
 }
 
-module.exports = { runCommand };
+module.exports = { add };
