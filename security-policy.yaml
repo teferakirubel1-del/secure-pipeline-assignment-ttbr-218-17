@@ -1,0 +1,10 @@
+policy:
+  fail_on:            # HARD GATE: blocks the merge
+    - severity: CRITICAL
+  warn_on:            # SOFT GATE: report only
+    - severity: MEDIUM
+    - severity: LOW
+  ignore:             # Exception that expires after 30 days
+    - cve_id: CVE-2023-45853
+      reason: "Example accepted risk, review before expiry"
+      expires: 2027-01-20
